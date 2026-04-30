@@ -1,0 +1,174 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* BODY */
+body {
+  background: #0f1115;
+  color: #e5e7eb;
+  padding: 20px;
+}
+
+/* INFO ATUALIZAÇÃO */
+#info-atualizacao {
+  margin-bottom: 15px;
+  font-size: 13px;
+  color: #9ca3af;
+}
+
+/* BARRA DE FILTROS */
+#barra-filtros-equipamentos {
+  margin-bottom: 20px;
+}
+
+#filtros-categorias,
+#filtros-bitola {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+/* BOTÕES */
+.btn-filtro,
+.btn-kva {
+  background: #1f2937;
+  color: #d1d5db;
+  border: 1px solid #374151;
+  padding: 6px 12px;
+  font-size: 13px;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: all 0.2s;
+}
+
+.btn-filtro:hover,
+.btn-kva:hover {
+  background: #374151;
+}
+
+.btn-filtro.ativo-total,
+.btn-kva.ativo {
+  background: #2563eb;
+  color: #fff;
+  border-color: #2563eb;
+}
+
+/* GRID DE CARDS */
+#painel {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+/* CARD */
+.card {
+  background: #1a1d23;
+  border: 1px solid #2a2f36;
+  border-radius: 8px;
+  padding: 12px;
+  position: relative;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 10px rgba(0,0,0,0.4);
+}
+
+/* HEADER */
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 10px;
+}
+
+.card-titulo {
+  font-size: 14px;
+  font-weight: bold;
+  color: #f3f4f6;
+}
+
+/* PRAZO / CONTRATO */
+.prazo-topo,
+.contrato-topo {
+  font-size: 11px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+.prazo-futuro {
+  background: #1f2937;
+  color: #93c5fd;
+}
+
+.prazo-hoje {
+  background: #78350f;
+  color: #facc15;
+}
+
+.prazo-atrasado {
+  background: #7f1d1d;
+  color: #fca5a5;
+}
+
+.contrato-topo {
+  background: #111827;
+  color: #9ca3af;
+}
+
+/* STATUS */
+.status-linha {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+}
+
+/* LED */
+.led {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+/* CORES STATUS */
+.status-disponivel .led {
+  background: #22c55e;
+}
+
+.status-locado .led {
+  background: #3b82f6;
+}
+
+.status-manutencao_leve .led {
+  background: #facc15;
+}
+
+.status-manutencao_pesada .led {
+  background: #ef4444;
+}
+
+/* CLIENTE / OBS */
+.cliente {
+  margin-top: 8px;
+  font-size: 13px;
+  color: #93c5fd;
+}
+
+.obs {
+  margin-top: 6px;
+  font-size: 12px;
+  color: #fca5a5;
+}
+
+/* OCULTAR CARD */
+.card-oculto {
+  display: none;
+}
